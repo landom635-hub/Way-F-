@@ -1,0 +1,6 @@
+{
+  "name": "Mundo dos Pequeninos",
+  "description": "Estúdio criativo para planejar a animação musical 3D Mundo dos Pequeninos: elenco, 10 episódios educativos, prompts prontos para Seedance 2.0 e Google Flow (Veo 3.1 Lite), guia de IAs grátis e adaptador de prompts com IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

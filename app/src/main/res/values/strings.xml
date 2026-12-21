@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Mundo dos Pequeninos</string>
+    <string name="brand_subtitle">Estúdio Musical 3D · 2–5 anos</string>
+    <string name="nav_home">Início</string>
+    <string name="nav_episodes">Episódios</string>
+    <string name="nav_ai_studio">Estúdio IA</string>
+    <string name="nav_tools">Ferramentas</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_copied">Prompt copiado!</string>
+    <string name="action_share">Compartilhar</string>
+    <string name="action_adapt_ai">Adaptar com IA</string>
+    <string name="action_back">Voltar</string>
+    <string name="action_retry">Tentar novamente</string>
+    <string name="action_save">Salvar</string>
+    <string name="action_delete">Excluir</string>
+    <string name="action_close">Fechar</string>
+</resources>
